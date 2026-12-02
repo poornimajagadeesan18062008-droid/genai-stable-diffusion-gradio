@@ -5,14 +5,21 @@ To design and deploy a prototype application for image generation utilizing the 
 
 ### PROBLEM STATEMENT:
 
+To develop an interactive image generation application using the Stable Diffusion model and Gradio framework. The application accepts text prompts and generates images based on user input. It also provides options to customize image generation using negative prompts, inference steps, guidance scale, width, and height.
+
 ### DESIGN STEPS:
 
 #### STEP 1:
+- Import the required libraries such as OS, Requests, JSON, PIL, Base64, and Gradio.
+- Load the Hugging Face API key and configure the Stable Diffusion text-to-image API endpoint.
 
 #### STEP 2:
+- Create helper functions to send text prompts and parameters to the Stable Diffusion API.
+- Convert the generated Base64 image output into a PIL image for display.
 
 #### STEP 3:
-
+- Develop an interactive Gradio interface with input fields for positive prompt, negative prompt, inference steps, guidance scale, width, and height.
+- Generate and display the image using the Submit button.
 ### PROGRAM:
 ```
 import os
@@ -123,8 +130,10 @@ demo.close()
 
 ### OUTPUT:
 <img width="959" height="465" alt="image" src="https://github.com/user-attachments/assets/f22e21a0-f4be-43bf-819e-fb6a860d9c47" />
+<img width="955" height="461" alt="image" src="https://github.com/user-attachments/assets/444484d4-9bfb-4273-8143-7c9ef0fd8918" />
 
 <img width="955" height="442" alt="image" src="https://github.com/user-attachments/assets/84c18bea-f3ff-437a-ada7-4c02ec900131" />
 
 
 ### RESULT:
+Thus, an interactive image generation application using the Stable Diffusion model and Gradio framework was successfully developed and implemented. The application generates images based on user-provided text prompts with customizable generation parameters.
