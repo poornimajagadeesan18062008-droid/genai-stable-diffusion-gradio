@@ -144,3 +144,10 @@ Thus, an interactive image generation application using the Stable Diffusion mod
 
 ### RESULT:
 Thus, an interactive image generation application using the Stable Diffusion model and Gradio framework was successfully developed and implemented. The application generates images based on user-provided text prompts with customizable generation parameters.
+
+
+
+
+### RESULT:
+Thus, an interactive image generation application using the Stable Diffusion model and Gradio framework was successfully developed and implemented. The application generates images based on user-provided text prompts with customizable generation parameters.
+
