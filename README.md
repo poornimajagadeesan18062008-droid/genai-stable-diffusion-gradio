@@ -137,3 +137,7 @@ demo.close()
 
 ### RESULT:
 Thus, an interactive image generation application using the Stable Diffusion model and Gradio framework was successfully developed and implemented. The application generates images based on user-provided text prompts with customizable generation parameters.
+
+ <img width="955" height="442" alt="image" src="https://github.com/user-attachments/assets/84c18bea-f3ff-437a-ada7-4c02ec900131" />
+### RESULT:
+Thus, an interactive image generation application using the Stable Diffusion model and Gradio framework was successfully developed and implemented. The application generates images based on user-provided text prompts with customizable generation parameters.
