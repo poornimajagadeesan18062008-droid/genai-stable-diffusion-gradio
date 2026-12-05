@@ -149,7 +149,7 @@ Thus, an interactive image generation application using the Stable Diffusion mod
 
 
 ### RESULT:
-Thus, an interactive image generation application using the Stable Diffusion model and Gradio framework was successfully 
+
 
 
 
